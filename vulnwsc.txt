@@ -139,7 +139,14 @@ ZyXEL NBG-416N AP Router
 ZyXEL NBG-418N AP Router
 ZyXEL NBG-418N AP Router NBG-418N
 ZyXEL Wireless AP Router NBG-417N
-
-
-
-A
+Archer C6 2.0
+Archer C6 3.0
+Archer C64 1.0
+Archer AX10 1.0
+Archer AX20 1.0
+TL-WR940N 6.0
+TL-WR941ND 6.0
+Mercusys MW305R 1.0
+Mercusys MW325R 1.0
+Huawei HG8245H
+ZTE F660
