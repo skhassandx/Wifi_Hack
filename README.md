@@ -6,16 +6,17 @@
 ### Installation :
 
 ```bash
- apt update && apt upgrade
- pkg install -y root-repo
- pkg install -y git sudo python wpa-supplicant pixiewps iw
- git clone https://github.com/skhassandx/Wifi_Hack.git
- cd Wifi_Hack
- chmod +x birihack.py
- sudo python birihack.py --help
-```
+apt update && apt upgrade
+pkg install -y root-repo
+pkg install -y git sudo python wpa-supplicant pixiewps iw
+git clone https://github.com/skhassandx/Wifi_Hack.git
+cd Wifi_Hack
+chmod +x birihack.py
+sudo python birihack.py --help
 
 #### Example : `sudo python birihack.py -i wlan0 -K`
+
+<FollowUp label="Termux-এ চালানোর আগে কি `python3 -m py_compile birihack.py` কমান্ডের আউটপুট বা আরেকটি ফ্ল্যাগ (যেমন `--stop-on-success`) যোগ করবেন?" query="birihack.py ফাইলে প্রথম সফল SSID পাওয়ার পর কিউ থামানোর জন্য --stop-on-success ফ্ল্যাগ যোগ করে দিন।"/>
 
 #### Note: 
 **First turn off your Wifi.**
